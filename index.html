@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-compass"></i>
+                <span>TourFolio.</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#trips">Trips</a>
+                <a href="#journals">Journals</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#gallery">Gallery</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="about">
+        <div class="hero-container">
+            <div class="hero-tag"><i class="fa-solid fa-graduation-cap"></i> BY: Rob Walter Gemeniano</div>
+            <h1 class="hero-title">Learning Beyond the <span>Classroom</span>.</h1>
+            <p class="hero-description">
+                Welcome to my educational tour portfolio! This is where I share the companies I've visited, the things I've learned, and the experiences I've gained during our visits and academic activities. Take a look at my journey, along with the photos and certificates I've collected along the way.
+            </p>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <span class="stat-number">6</span>
+                    <span class="stat-label">Destinations</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">6</span>
+                    <span class="stat-label">6 Companies Visited</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">1</span>
+                    <span class="stat-label">Certificate Received</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="trips">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Exploration Overview</p>
+                <h2 class="section-title">Major Educational Tours</h2>
+            </div>
+
+            <div class="trip-grid">
+                <div class="trip-card">
+                    <div class="trip-badge">Business Systems</div>
+                    <img src="926882475_29997718529835642_5876570368933901184_n.jpg" alt="MarioSoft Solutions technology visit" class="trip-img" onclick="openModal(this.src, 'MarioSoft Solutions Inc.')">
+                    <div class="trip-body">
+                        <span class="trip-date"><i class="fa-regular fa-calendar"></i> November 25, 2026</span>
+                        <h3>MarioSoft Solutions Inc.</h3>
+                        <p>Learned how business websites display information and reports, while applications support accounting and transaction processing.</p>
+                        <div class="trip-tags">
+                            <span><i class="fa-solid fa-location-dot"></i> General Maxilom Avenue, Cebu City</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trip-card">
+                    <div class="trip-badge">IIoT & Innovation</div>
+                    <img src="932341282_29997720396502122_7863091208276012714_n.jpg" alt="Cubeworks technology solutions visit" class="trip-img" onclick="openModal(this.src, 'Cubeworks Technology Consulting and Solutions Inc.')">
+                    <div class="trip-body">
+                        <span class="trip-date"><i class="fa-regular fa-calendar"></i> November 25, 2026</span>
+                        <h3>Cubeworks Technology Consulting and Solutions Inc.</h3>
+                        <p>Explored Industrial Internet of Things, digital records, manufacturing monitoring, and energy management solutions.</p>
+                        <div class="trip-tags">
+                            <span><i class="fa-solid fa-location-dot"></i> Jasmin Street, Cebu City</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trip-card">
+                    <div class="trip-badge">Networking</div>
+                    <img src="928200051_30016879577919537_8924572694970268367_n.jpg" alt="Rivan IT networking visit" class="trip-img" onclick="openModal(this.src, 'Rivan IT')">
+                    <div class="trip-body">
+                        <span class="trip-date"><i class="fa-regular fa-calendar"></i> November 26, 2026</span>
+                        <h3>Rivan IT</h3>
+                        <p>Observed networking demonstrations using a Cisco router and learned about preparing and testing fiber optic cables.</p>
+                        <div class="trip-tags">
+                            <span><i class="fa-solid fa-location-dot"></i> V. Rama Avenue, Cebu City</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trip-card">
+                    <div class="trip-badge">3D & Virtual Reality</div>
+                    <img src="929376623_30016893284584833_3810982202365492378_n.jpg" alt="Mata Technologies virtual reality visit" class="trip-img" onclick="openModal(this.src, 'Mata Technologies Inc.')">
+                    <div class="trip-body">
+                        <span class="trip-date"><i class="fa-regular fa-calendar"></i> November 26, 2026</span>
+                        <h3>Mata Technologies Inc.</h3>
+                        <p>Learned about 3D simulation, virtual reality, and technology integration, including the company's completed projects.</p>
+                        <div class="trip-tags">
+                            <span><i class="fa-solid fa-location-dot"></i> General Maxilom Avenue, Cebu City</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trip-card">
+                    <div class="trip-badge">Software Development</div>
+                    <img src="927317007_30033055106301984_8764265289111131538_n.jpg" alt="Sansan Global Development Center visit" class="trip-img" onclick="openModal(this.src, 'Sansan Global Development Center Inc.')">
+                    <div class="trip-body">
+                        <span class="trip-date"><i class="fa-regular fa-calendar"></i> November 27, 2026</span>
+                        <h3>Sansan Global Development Center Inc.</h3>
+                        <p>Learned about the company's work in converting analog information into digital formats and its flexible work arrangements.</p>
+                        <div class="trip-tags">
+                            <span><i class="fa-solid fa-location-dot"></i> Archbishop Reyes Avenue, Lahug, Cebu City</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trip-card">
+                    <div class="trip-badge">Weather & Astronomy</div>
+                    <img src="932493684_30033060719634756_746996562312420616_n.jpg" alt="PAGASA Visayas Planetarium visit" class="trip-img" onclick="openModal(this.src, 'PAGASA Visayas Planetarium')">
+                    <div class="trip-body">
+                        <span class="trip-date"><i class="fa-solid fa-calendar"></i> November 26,2026</span>
+                        <h3>PAGASA Visayas Planetarium</h3>
+                        <p>Explored topics about weather, climate change, weather measurements, the solar system, and the discovery of planets.</p>
+                        <div class="trip-tags">
+                            <span><i class="fa-solid fa-location-dot"></i> Airport Road, Lapu-Lapu City</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-alt" id="journals">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Reflections & Notes</p>
+                <h2 class="section-title">Field Study Journals</h2>
+            </div>
+
+            <div class="journal-list">
+                <article class="journal-card">
+                    <div class="journal-sidebar">
+                        <span class="journal-entry-no">Entry #01</span>
+                        <span class="journal-date">Nov 25, 2026</span>
+                    </div>
+                    <div class="journal-content">
+                        <h3>Understanding Business Websites and Applications</h3>
+                        <p class="journal-lead">Key Takeaway from MarioSoft Solutions Inc.</p>
+                        <p>
+                            During our visit to MarioSoft Solutions Inc., we learned about two systems used in business operations: websites and applications. The website focuses on the user interface and displays reports such as sales and inventory. The application is used for accounting and handling transactions. We learned that these two systems support each other by helping businesses organize information and process their daily activities.
+                        </p>
+                        <div class="key-learnings">
+                            <strong><i class="fa-solid fa-lightbulb"></i> Key Learnings:</strong>
+                            <ul>
+                                <li>Websites can display business information and reports.</li>
+                                <li>Applications can support accounting and transaction processing.</li>
+                                <li>Connected systems help make business operations more organized.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="journal-card">
+                    <div class="journal-sidebar">
+                        <span class="journal-entry-no">Entry #02</span>
+                        <span class="journal-date">Nov 25, 2026</span>
+                    </div>
+                    <div class="journal-content">
+                        <h3>Industrial Internet of Things and Technology Solutions</h3>
+                        <p class="journal-lead">Key Takeaway from Cubeworks Technology Consulting and Solutions Inc.</p>
+                        <p>
+                            During our visit to Cubeworks, we were introduced to the Industrial Internet of Things (IIoT) and how technology can be used to address real-world problems. We learned that the company was started by two founders and that its teams can have around 20 members. The presentation included examples such as helping address water problems in Cagayan de Oro, monitoring manufacturing processes, and developing energy management solutions. We also learned about converting paper documents into electronic records. Telekinesis and telepathy were also mentioned during the discussion. The company used demonstrations to present its work and history, which helped us understand the topics through examples.
+                        </p>
+                        <div class="key-learnings">
+                            <strong><i class="fa-solid fa-lightbulb"></i> Key Learnings:</strong>
+                            <ul>
+                                <li>IIoT connects digital technology with industrial processes.</li>
+                                <li>Digital records can make documents easier to organize and access.</li>
+                                <li>Monitoring systems can support manufacturing and energy management.</li>
+                                <li>Technology projects can be developed through teamwork and practical demonstrations.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="journal-card">
+                    <div class="journal-sidebar">
+                        <span class="journal-entry-no">Entry #03</span>
+                        <span class="journal-date">Nov 26, 2026</span>
+                    </div>
+                    <div class="journal-content">
+                        <h3>Learning the Basics of Networking and Fiber Optics</h3>
+                        <p class="journal-lead">Key Takeaway from Rivan IT</p>
+                        <p>
+                            During our visit to Rivan IT, we focused on computer networking and its practical applications. We visited the training center and watched a demonstration showing two phones connected through a Cisco router. We also learned about fiber optic cables and saw how the wires are prepared through cutting and stripping. After preparing the cables, their connections are checked to see if they are working properly. This visit helped us understand that networking involves both connecting devices and testing the connections.
+                        </p>
+                        <div class="key-learnings">
+                            <strong><i class="fa-solid fa-lightbulb"></i> Key Learnings:</strong>
+                            <ul>
+                                <li>Routers allow devices to connect through a network.</li>
+                                <li>Cisco equipment can be used for networking practice.</li>
+                                <li>Fiber optic cables carry data through light signals.</li>
+                                <li>Proper cable preparation and testing help ensure reliable connections.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="journal-card">
+                    <div class="journal-sidebar">
+                        <span class="journal-entry-no">Entry #04</span>
+                        <span class="journal-date">Nov 26, 2026</span>
+                    </div>
+                    <div class="journal-content">
+                        <h3>Exploring 3D Simulation and Virtual Reality</h3>
+                        <p class="journal-lead">Key Takeaway from Mata Technologies Inc.</p>
+                        <p>
+                            During our visit to Mata Technologies Inc., we learned about 3D simulation, technology integration, and virtual reality. The company shared that it had completed more than 100 projects. We also learned that its name came from the word "Eyes." Another point discussed was its flexible working arrangement, where employees may work online or onsite. This visit showed us how 3D simulation and virtual reality can be used in different projects and how technology companies can support flexible work arrangements.
+                        </p>
+                        <div class="key-learnings">
+                            <strong><i class="fa-solid fa-lightbulb"></i> Key Learnings:</strong>
+                            <ul>
+                                <li>3D simulation creates digital models of objects or environments.</li>
+                                <li>Virtual reality provides an interactive digital experience.</li>
+                                <li>Technology integration combines systems to support a project.</li>
+                                <li>Some companies offer both online and onsite work arrangements.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="journal-card">
+                    <div class="journal-sidebar">
+                        <span class="journal-entry-no">Entry #05</span>
+                        <span class="journal-date">Nov 27, 2026</span>
+                    </div>
+                    <div class="journal-content">
+                        <h3>Understanding Digital Transformation and Workplace Practices</h3>
+                        <p class="journal-lead">Key Takeaway from Sansan Global Development Center Inc.</p>
+                        <p>
+                            During our visit to Sansan Global Development Center Inc., we learned that the company has been operating since 2007. One of the topics discussed was converting analog information into digital formats. We were also introduced to its four main services, although I did not record their names. The company follows an eight-hour workday and offers a flexible setup where employees alternate between onsite and remote work, including a three-day arrangement. We also learned that its workforce had grown by more than 80 employees over the previous two years.
+                        </p>
+                        <div class="key-learnings">
+                            <strong><i class="fa-solid fa-lightbulb"></i> Key Learnings:</strong>
+                            <ul>
+                                <li>Digital transformation changes analog information into digital formats.</li>
+                                <li>Digital information can be easier to store and manage.</li>
+                                <li>Companies may offer flexible onsite and remote work arrangements.</li>
+                                <li>Business growth can lead to an increase in employees and operations.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="journal-card">
+                    <div class="journal-sidebar">
+                        <span class="journal-entry-no">Entry #06</span>
+                        <span class="journal-date">Cebu Educational Tour</span>
+                    </div>
+                    <div class="journal-content">
+                        <h3>Learning About Weather, Climate Change, and the Solar System</h3>
+                        <p class="journal-lead">Key Takeaway from PAGASA Visayas Planetarium</p>
+                        <p>
+                            During our visit to the PAGASA Visayas Planetarium, we learned about weather, climate change, scientific measurements, and the solar system. The discussion introduced us to how weather is measured and why observing weather conditions is important. We also learned about climate change and explored topics about the planets, including their discovery and history. This visit helped me appreciate how science and observation can improve our understanding of Earth, the atmosphere, and space.
+                        </p>
+                        <div class="key-learnings">
+                            <strong><i class="fa-solid fa-lightbulb"></i> Key Learnings:</strong>
+                            <ul>
+                                <li>Weather measurements help us observe atmospheric conditions.</li>
+                                <li>Climate change affects Earth's environment.</li>
+                                <li>The solar system includes the Sun, planets, and other objects in space.</li>
+                                <li>Learning about the discovery and history of planets helps us understand space.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="certificates">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Credentials & Recognition</p>
+                <h2 class="section-title">Certificates of Participation</h2>
+            </div>
+
+            <div class="cert-grid">
+                <div class="cert-card" onclick="openModal('ff43e30f-c15f-4c75-99de-82e27ebdb2f5 (1).png', 'Certificate of Completion - Tech Hub Tour 2023')">
+                    <div class="cert-img-wrapper">
+                        <img src="ff43e30f-c15f-4c75-99de-82e27ebdb2f5 (1).png" alt="Tech Tour Certificate">
+                        <div class="cert-overlay">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            <span>View Full Certificate</span>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Certificate of Educational Tour Completion</h4>
+                        <p>WATT • Issued: NOV 2026</p>
+                    </div>
+                </div>
+                    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-alt" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Captured Moments</p>
+                <h2 class="section-title">Tour Photo Gallery</h2>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal('925334280_29997717459835749_7468785999067790545_n.jpg', 'Group Discussion at MarioSoft')">
+                    <img src="925334280_29997717459835749_7468785999067790545_n.jpg" alt="Group Collaboration">
+                    <div class="gallery-caption">Group Lecture & Discussion</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('926851966_30016889441251884_6014494335731495148_n.jpg', '3D SIMULATION')">
+                    <img src="926851966_30016889441251884_6014494335731495148_n.jpg" alt="MATA">
+                    <div class="gallery-caption">3D Simulation Demonstration</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('50897b5c-954b-42ce-80c5-fff1e80ff5cc.png', 'Cisco Router Config')">
+                    <img src="931315664_30016866074587554_242275933073194759_n.jpg" alt="Briefing Room">
+                    <div class="gallery-caption">Hands On Networking Configuration</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('921817809_1513367243549187_20156976850093721_n.jpg', 'Briefing and Orientation')">
+                    <img src="927706185_1625290618874496_5105502728397893470_n.jpg" alt="">
+                    <div class="gallery-caption">Company tour at SanSan</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close-btn">&times;</span>
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <img id="modalImg" src="" alt="Full view">
+            <p id="modalCaption"></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© 2026 Rob Walter C. Gemeniano. Submitted for Educational Tour Portfolio Assessment.</p>
+            <p class="footer-sub">• Ready for deployment</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
